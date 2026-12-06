@@ -6,49 +6,49 @@
     "status": "empty",
     "fetched": 0,
     "kept": 0,
-    "duration_s": 25.64,
+    "duration_s": 15.51,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
     "last_success": "2026-12-04T20:21:28+00:00",
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   {
     "name": "JobSpy: NPI program manager",
     "source": "jobspy",
     "tier": "aggregator",
     "status": "ok",
-    "fetched": 2,
-    "kept": 1,
-    "duration_s": 40.48,
+    "fetched": 12,
+    "kept": 3,
+    "duration_s": 30.01,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
     "name": "JobSpy: Oracle hardware supply chain",
     "source": "jobspy",
     "tier": "aggregator",
-    "status": "ok",
-    "fetched": 19,
+    "status": "empty",
+    "fetched": 0,
     "kept": 0,
-    "duration_s": 37.18,
+    "duration_s": 19.24,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
     "last_success": "2026-12-05T19:54:15+00:00",
-    "consecutive_failures": 0
+    "consecutive_failures": 1
   },
   {
     "name": "JobSpy: Tesla program manager",
     "source": "jobspy",
     "tier": "aggregator",
     "status": "ok",
-    "fetched": 5,
+    "fetched": 4,
     "kept": 0,
-    "duration_s": 22.16,
+    "duration_s": 11.46,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -56,12 +56,12 @@
     "source": "jobspy",
     "tier": "aggregator",
     "status": "ok",
-    "fetched": 22,
+    "fetched": 16,
     "kept": 0,
-    "duration_s": 7.77,
+    "duration_s": 3.12,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -69,12 +69,12 @@
     "source": "jobspy",
     "tier": "aggregator",
     "status": "ok",
-    "fetched": 23,
+    "fetched": 10,
     "kept": 0,
-    "duration_s": 61.84,
+    "duration_s": 43.57,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -82,12 +82,12 @@
     "source": "jobspy",
     "tier": "aggregator",
     "status": "ok",
-    "fetched": 60,
-    "kept": 3,
-    "duration_s": 54.83,
+    "fetched": 40,
+    "kept": 0,
+    "duration_s": 40.53,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -96,11 +96,11 @@
     "tier": "api",
     "status": "ok",
     "fetched": 237,
-    "kept": 1,
-    "duration_s": 5.27,
+    "kept": 0,
+    "duration_s": 5.24,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -110,10 +110,10 @@
     "status": "ok",
     "fetched": 79,
     "kept": 0,
-    "duration_s": 2.06,
+    "duration_s": 2.57,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -122,11 +122,11 @@
     "tier": "api",
     "status": "ok",
     "fetched": 2603,
-    "kept": 1,
-    "duration_s": 27.8,
+    "kept": 0,
+    "duration_s": 26.91,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -135,28 +135,30 @@
     "tier": "api",
     "status": "ok",
     "fetched": 56,
-    "kept": 1,
-    "duration_s": 5.5,
+    "kept": 0,
+    "duration_s": 5.12,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
     "name": "Applied Materials (workday)",
     "source": "workday",
     "tier": "api",
-    "status": "partial",
-    "fetched": 60,
+    "status": "error",
+    "fetched": 0,
     "kept": 0,
-    "duration_s": 20.88,
+    "duration_s": 26.66,
     "errors": [
+      "query 'Supply Chain Program Manager': Client error '429 Too Many Requests' for url 'https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "query 'Materials': Client error '429 Too Many Requests' for url 'https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'NPI': Client error '429 Too Many Requests' for url 'https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "query 'NPI': Client error '429 Too Many Requests' for url 'https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "query 'Supply Chain Program Manager': Client error '429 Too Many Requests' for url 'https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429; query 'Materials': Client error '429 Too Many Requests' for ur"
     ],
-    "checked_at": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
     "last_success": "2026-12-05T19:54:15+00:00",
-    "consecutive_failures": 0
+    "consecutive_failures": 1
   },
   {
     "name": "Astranis (greenhouse)",
@@ -165,58 +167,52 @@
     "status": "ok",
     "fetched": 164,
     "kept": 0,
-    "duration_s": 28.12,
+    "duration_s": 27.46,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
     "name": "Broadcom (workday)",
     "source": "workday",
     "tier": "api",
-    "status": "error",
-    "fetched": 0,
+    "status": "partial",
+    "fetched": 20,
     "kept": 0,
-    "duration_s": 35.6,
+    "duration_s": 42.47,
     "errors": [
       "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'Operations': Client error '429 Too Many Requests' for url 'https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429; query 'Operations': Client error '429 Too Many Requests' for ur"
+      "query 'Operations': Client error '429 Too Many Requests' for url 'https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     ],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-04T20:21:28+00:00",
-    "consecutive_failures": 1
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
+    "consecutive_failures": 0
   },
   {
     "name": "Cisco (workday)",
     "source": "workday",
     "tier": "api",
-    "status": "error",
-    "fetched": 0,
-    "kept": 0,
-    "duration_s": 42.06,
-    "errors": [
-      "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'NPI': Client error '429 Too Many Requests' for url 'https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'Hardware Program Manager': Client error '429 Too Many Requests' for url 'https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429; query 'NPI': Client error '429 Too Many Requests' for url 'https://cisc"
-    ],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-04T20:21:28+00:00",
-    "consecutive_failures": 1
+    "status": "ok",
+    "fetched": 127,
+    "kept": 1,
+    "duration_s": 22.59,
+    "errors": [],
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
+    "consecutive_failures": 0
   },
   {
     "name": "Crusoe (ashby)",
     "source": "ashby",
     "tier": "api",
     "status": "ok",
-    "fetched": 296,
+    "fetched": 295,
     "kept": 0,
-    "duration_s": 28.57,
+    "duration_s": 28.95,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -226,10 +222,10 @@
     "status": "ok",
     "fetched": 119,
     "kept": 0,
-    "duration_s": 28.39,
+    "duration_s": 28.86,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -239,10 +235,10 @@
     "status": "ok",
     "fetched": 29,
     "kept": 0,
-    "duration_s": 28.13,
+    "duration_s": 27.65,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -251,46 +247,40 @@
     "tier": "api",
     "status": "ok",
     "fetched": 193,
-    "kept": 1,
-    "duration_s": 3.54,
+    "kept": 0,
+    "duration_s": 3.27,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
     "name": "HPE (workday)",
     "source": "workday",
     "tier": "api",
-    "status": "error",
-    "fetched": 0,
+    "status": "partial",
+    "fetched": 58,
     "kept": 0,
-    "duration_s": 40.22,
+    "duration_s": 38.1,
     "errors": [
-      "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "query 'NPI': Client error '429 Too Many Requests' for url 'https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'Program Manager': Client error '429 Too Many Requests' for url 'https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429; query 'NPI': Client error '429 Too Many Requests' for url 'https://hpe.wd5.mywo"
+      "query 'Program Manager': Client error '429 Too Many Requests' for url 'https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     ],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-04T20:21:28+00:00",
-    "consecutive_failures": 1
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
+    "consecutive_failures": 0
   },
   {
     "name": "Intel (workday)",
     "source": "workday",
     "tier": "api",
-    "status": "partial",
-    "fetched": 20,
+    "status": "ok",
+    "fetched": 100,
     "kept": 0,
-    "duration_s": 27.99,
-    "errors": [
-      "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'Program Manager': Client error '429 Too Many Requests' for url 'https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "query 'NPI': Client error '429 Too Many Requests' for url 'https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
-    ],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "duration_s": 20.23,
+    "errors": [],
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -300,10 +290,10 @@
     "status": "ok",
     "fetched": 106,
     "kept": 0,
-    "duration_s": 28.67,
+    "duration_s": 28.97,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -313,10 +303,10 @@
     "status": "ok",
     "fetched": 83,
     "kept": 0,
-    "duration_s": 28.06,
+    "duration_s": 27.38,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -326,28 +316,28 @@
     "status": "error",
     "fetched": 0,
     "kept": 0,
-    "duration_s": 27.59,
+    "duration_s": 28.79,
     "errors": [
       "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "query 'NPI': Client error '429 Too Many Requests' for url 'https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "query 'Program Manager': Client error '429 Too Many Requests' for url 'https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429; query 'NPI': Client error '429 Too Many Requests' for url 'https://micron."
     ],
-    "checked_at": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
     "last_success": "2026-12-04T20:21:28+00:00",
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   {
     "name": "Microsoft (eightfold)",
     "source": "eightfold",
     "tier": "api",
     "status": "ok",
-    "fetched": 122,
-    "kept": 3,
-    "duration_s": 3.41,
+    "fetched": 117,
+    "kept": 0,
+    "duration_s": 6.64,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -357,30 +347,32 @@
     "status": "error",
     "fetched": 0,
     "kept": 0,
-    "duration_s": 29.74,
+    "duration_s": 31.4,
     "errors": [
-      "query 'Supply Chain': Client error '422 Unprocessable Entity' for url 'https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422",
+      "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "query 'Program Manager': Client error '422 Unprocessable Entity' for url 'https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422",
-      "query 'Supply Chain': Client error '422 Unprocessable Entity' for url 'https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422; query 'Program Manager': Client error '422 Unprocessable Entity' for url 'http"
+      "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429; query 'Program Manager': Client error '422 Unprocessable Entity' for url 'https:/"
     ],
-    "checked_at": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
     "last_success": "2026-11-07T02:54:35+00:00",
-    "consecutive_failures": 28
+    "consecutive_failures": 29
   },
   {
     "name": "Nvidia (workday)",
     "source": "workday",
     "tier": "api",
     "status": "partial",
-    "fetched": 72,
+    "fetched": 20,
     "kept": 0,
-    "duration_s": 20.16,
+    "duration_s": 36.97,
     "errors": [
       "query 'Hardware Technical Program Manager': Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "query 'NPI': Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
       "query 'Operations Program Manager': Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     ],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -388,12 +380,12 @@
     "source": "eightfold",
     "tier": "api",
     "status": "ok",
-    "fetched": 111,
+    "fetched": 110,
     "kept": 0,
-    "duration_s": 5.88,
+    "duration_s": 6.76,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -401,14 +393,14 @@
     "source": "workday",
     "tier": "api",
     "status": "partial",
-    "fetched": 40,
+    "fetched": 59,
     "kept": 0,
-    "duration_s": 19.98,
+    "duration_s": 20.47,
     "errors": [
       "query 'Program Manager': Client error '429 Too Many Requests' for url 'https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     ],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -418,10 +410,10 @@
     "status": "ok",
     "fetched": 324,
     "kept": 0,
-    "duration_s": 28.86,
+    "duration_s": 29.18,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -431,23 +423,23 @@
     "status": "empty",
     "fetched": 0,
     "kept": 0,
-    "duration_s": 28.27,
+    "duration_s": 28.0,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
     "last_success": "2026-11-13T19:14:36+00:00",
-    "consecutive_failures": 21
+    "consecutive_failures": 22
   },
   {
     "name": "SpaceX (greenhouse)",
     "source": "greenhouse",
     "tier": "api",
     "status": "ok",
-    "fetched": 3363,
+    "fetched": 3362,
     "kept": 0,
-    "duration_s": 27.98,
+    "duration_s": 27.16,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -457,10 +449,10 @@
     "status": "ok",
     "fetched": 140,
     "kept": 0,
-    "duration_s": 28.05,
+    "duration_s": 27.21,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -470,10 +462,10 @@
     "status": "ok",
     "fetched": 247,
     "kept": 0,
-    "duration_s": 30.16,
+    "duration_s": 28.78,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   },
   {
@@ -483,10 +475,10 @@
     "status": "ok",
     "fetched": 27,
     "kept": 0,
-    "duration_s": 21.16,
+    "duration_s": 20.65,
     "errors": [],
-    "checked_at": "2026-12-05T19:54:15+00:00",
-    "last_success": "2026-12-05T19:54:15+00:00",
+    "checked_at": "2026-12-06T19:53:34+00:00",
+    "last_success": "2026-12-06T19:53:34+00:00",
     "consecutive_failures": 0
   }
 ]
