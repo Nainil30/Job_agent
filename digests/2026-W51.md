@@ -1,6 +1,6 @@
 # Job Scout Digest - 2026-W51
 
-_Updated 2026-12-17 17:44 UTC · 954 open roles tracked · 0 apply-now · 11 to review · 🤖 = LLM-scored, 🔣 = keyword-scored_
+_Updated 2026-12-18 17:29 UTC · 963 open roles tracked · 0 apply-now · 10 to review · 🤖 = LLM-scored, 🔣 = keyword-scored_
 
 ## 🚀 Tier 1 - Apply now (score ≥ 85)
 
@@ -14,7 +14,6 @@ _Nothing at this level right now._
 | **81** 🔣 | Google | Technical Program Manager III, Data Center Equipment NPI, Cloud Supply Chain | Sunnyvale, CA, USA; Atlanta, GA, USA | 2026-11-11 | title: npi, title: supply chain, title: technical program manager | [Open](https://www.google.com/about/careers/applications/jobs/results/114767112076960454) |
 | **78** 🔣 | Google | NPI Product Operations Program Manager, Google Cloud Supply Chain | Sunnyvale, CA, USA | 2026-10-08 | title: npi, title: supply chain, title: program manager | [Open](https://www.google.com/about/careers/applications/jobs/results/82959607827178182) |
 | **77** 🔣 | Google | Program Manager III, NPI Operations, Cloud Supply Chain | Sunnyvale, CA, USA | 2026-12-16 | title: npi, title: supply chain, title: program manager | [Open](https://www.google.com/about/careers/applications/jobs/results/134161589879087814) |
-| **72** 🔣 | Google | Technical Program Manager, New Product Introduction, Google Data Centers | Austin, TX, USA | 2026-12-01 | title: new product introduction, title: technical program manager, title: program manager | [Open](https://careers.google.com/jobs/results/114463645793952454-technical-program-manager/) |
 | **72** 🔣 | Google | Technical Program Manager, New Product Introduction, Google Data Centers | Atlanta, GA, USA; Austin, TX, USA; Cedar Rapids, IA, USA; Ad | 2026-12-01 | title: new product introduction, title: technical program manager, title: program manager | [Open](https://www.google.com/about/careers/applications/jobs/results/114463645793952454) |
 | **71** 🔣 | Cisco | Silicon NPI Supply Chain Program Manager (SCPM) | San Jose, California, US | 2026-11-03 | title: npi, title: supply chain, title: program manager | [Open](https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Silicon-NPI-Supply-Chain-Program-Manager--SCPM-_2024969) |
 | **71** 🔣 | AMD | Supply Chain Program Manager, Rack Supply | Austin, Texas | 2026-11-03 | title: supply chain, title: program manager, jd: clear-to-build | [Open](https://careers.amd.com/careers-home/jobs/93896?lang=en-us) |
@@ -26,38 +25,38 @@ _Nothing at this level right now._
 
 | Source | Tier | Status | Listings | Kept | Note |
 | :--- | :--- | :---: | ---: | ---: | :--- |
-| JobSpy: Dell supply chain | aggregator | 🟢 ok | 6 | 0 |  |
-| JobSpy: NPI program manager | aggregator | 🟢 ok | 9 | 4 |  |
-| JobSpy: Oracle hardware supply chain | aggregator | 🟢 ok | 10 | 0 |  |
-| JobSpy: Tesla program manager | aggregator | 🟢 ok | 6 | 0 |  |
-| JobSpy: Tesla supply chain | aggregator | 🟢 ok | 14 | 0 |  |
-| JobSpy: hardware technical program manager datacenter | aggregator | 🟢 ok | 20 | 1 |  |
-| JobSpy: materials program manager | aggregator | 🟢 ok | 30 | 2 |  |
+| JobSpy: Dell supply chain | aggregator | 🟢 ok | 14 | 0 |  |
+| JobSpy: NPI program manager | aggregator | 🟢 ok | 37 | 3 |  |
+| JobSpy: Oracle hardware supply chain | aggregator | 🟢 ok | 16 | 0 |  |
+| JobSpy: Tesla program manager | aggregator | 🟢 ok | 5 | 0 |  |
+| JobSpy: Tesla supply chain | aggregator | 🟢 ok | 12 | 0 |  |
+| JobSpy: hardware technical program manager datacenter | aggregator | 🟢 ok | 40 | 3 |  |
+| JobSpy: materials program manager | aggregator | 🟢 ok | 40 | 3 |  |
 | AMD (jibe) | api | 🔴 error | 0 | 0 | query 'supply chain': |
 | Amazon (amazon) | api | 🟢 ok | 79 | 0 |  |
-| Anduril (greenhouse) | api | 🟢 ok | 2629 | 6 |  |
-| Apple (apple) | api | 🟢 ok | 72 | 1 |  |
-| Applied Materials (workday) | api | 🟡 partial | 20 | 1 | query 'Supply Chain Program Manager': Client error '429 Too Many Requests' for url 'https: |
-| Astranis (greenhouse) | api | 🟢 ok | 160 | 0 |  |
-| Broadcom (workday) | api | 🔴 error | 0 | 0 | failing 3 runs in a row - check config. query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://broadcom.wd1.m |
+| Anduril (greenhouse) | api | 🟢 ok | 2635 | 0 |  |
+| Apple (apple) | api | 🟢 ok | 63 | 0 |  |
+| Applied Materials (workday) | api | 🔴 error | 0 | 0 | query 'Supply Chain Program Manager': Client error '429 Too Many Requests' for url 'https: |
+| Astranis (greenhouse) | api | 🟢 ok | 148 | 0 |  |
+| Broadcom (workday) | api | 🔴 error | 0 | 0 | failing 4 runs in a row - check config. query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://broadcom.wd1.m |
 | Cisco (workday) | api | 🔴 error | 0 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://cisco.wd5.mywo |
-| Crusoe (ashby) | api | 🟢 ok | 245 | 0 |  |
+| Crusoe (ashby) | api | 🟢 ok | 247 | 3 |  |
 | Etched (ashby) | api | 🟢 ok | 130 | 0 |  |
-| Figure AI (greenhouse) | api | 🟢 ok | 27 | 0 |  |
-| Google (google) | api | 🟢 ok | 180 | 5 |  |
-| HPE (workday) | api | 🟡 partial | 20 | 1 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://hpe.wd5.mywork |
-| Intel (workday) | api | 🟡 partial | 57 | 2 | query 'Program Manager': Client error '429 Too Many Requests' for url 'https://intel.wd1.m |
-| Lambda (ashby) | api | 🟢 ok | 113 | 0 |  |
-| Lightmatter (greenhouse) | api | 🟢 ok | 85 | 0 |  |
-| Micron (workday) | api | 🔴 error | 0 | 0 | failing 3 runs in a row - check config. query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://micron.wd1.myw |
-| Microsoft (eightfold) | api | 🟢 ok | 119 | 2 |  |
-| NXP (workday) | api | 🔴 error | 0 | 0 | failing 40 runs in a row - check config. query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://nxp.wd3.mywork |
-| Nvidia (workday) | api | 🟡 partial | 108 | 2 | query 'Operations Program Manager': Client error '429 Too Many Requests' for url 'https:// |
-| Qualcomm (eightfold) | api | 🟢 ok | 118 | 0 |  |
-| Samsung Semiconductor (workday) | api | 🔴 error | 0 | 0 | failing 4 runs in a row - check config. query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://sec.wd3.mywork |
-| Saronic (ashby) | api | 🟢 ok | 321 | 0 |  |
-| Shield AI (lever) | api | 🟠 empty | 0 | 0 | failing 33 runs in a row - check config.  |
-| SpaceX (greenhouse) | api | 🟢 ok | 3562 | 0 |  |
-| Tenstorrent (greenhouse) | api | 🟢 ok | 144 | 0 |  |
-| Zoox (lever) | api | 🟢 ok | 272 | 1 |  |
-| Meta (browser) | browser | 🟢 ok | 27 | 0 |  |
+| Figure AI (greenhouse) | api | 🟢 ok | 26 | 0 |  |
+| Google (google) | api | 🟢 ok | 185 | 4 |  |
+| HPE (workday) | api | 🟡 partial | 20 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://hpe.wd5.mywork |
+| Intel (workday) | api | 🟡 partial | 40 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://intel.wd1.mywo |
+| Lambda (ashby) | api | 🟢 ok | 115 | 0 |  |
+| Lightmatter (greenhouse) | api | 🟢 ok | 83 | 0 |  |
+| Micron (workday) | api | 🔴 error | 0 | 0 | failing 4 runs in a row - check config. query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://micron.wd1.myw |
+| Microsoft (eightfold) | api | 🟢 ok | 121 | 0 |  |
+| NXP (workday) | api | 🔴 error | 0 | 0 | failing 41 runs in a row - check config. query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://nxp.wd3.mywork |
+| Nvidia (workday) | api | 🔴 error | 0 | 0 | query 'Hardware Technical Program Manager': Client error '429 Too Many Requests' for url ' |
+| Qualcomm (eightfold) | api | 🟢 ok | 117 | 1 |  |
+| Samsung Semiconductor (workday) | api | 🟢 ok | 77 | 1 |  |
+| Saronic (ashby) | api | 🟢 ok | 323 | 0 |  |
+| Shield AI (lever) | api | 🟠 empty | 0 | 0 | failing 34 runs in a row - check config.  |
+| SpaceX (greenhouse) | api | 🟢 ok | 3578 | 0 |  |
+| Tenstorrent (greenhouse) | api | 🟢 ok | 140 | 0 |  |
+| Zoox (lever) | api | 🟢 ok | 274 | 1 |  |
+| Meta (browser) | browser | 🟢 ok | 28 | 0 |  |
