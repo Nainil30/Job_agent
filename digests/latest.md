@@ -1,6 +1,6 @@
-# Job Scout Digest - 2026-W52
+# Job Scout Digest - 2026-W53
 
-_Updated 2026-12-27 17:53 UTC · 933 open roles tracked · 0 apply-now · 8 to review · 🤖 = LLM-scored, 🔣 = keyword-scored_
+_Updated 2026-12-28 22:04 UTC · 939 open roles tracked · 0 apply-now · 8 to review · 🤖 = LLM-scored, 🔣 = keyword-scored_
 
 ## 🚀 Tier 1 - Apply now (score ≥ 85)
 
@@ -23,38 +23,38 @@ _Nothing at this level right now._
 
 | Source | Tier | Status | Listings | Kept | Note |
 | :--- | :--- | :---: | ---: | ---: | :--- |
-| JobSpy: Dell supply chain | aggregator | 🟢 ok | 7 | 0 |  |
+| JobSpy: Dell supply chain | aggregator | 🟢 ok | 6 | 0 |  |
 | JobSpy: NPI program manager | aggregator | 🟢 ok | 30 | 0 |  |
-| JobSpy: Oracle hardware supply chain | aggregator | 🟢 ok | 17 | 0 |  |
+| JobSpy: Oracle hardware supply chain | aggregator | 🟢 ok | 16 | 0 |  |
 | JobSpy: Tesla program manager | aggregator | 🟢 ok | 4 | 0 |  |
-| JobSpy: Tesla supply chain | aggregator | 🟢 ok | 5 | 0 |  |
-| JobSpy: hardware technical program manager datacenter | aggregator | 🟢 ok | 23 | 4 |  |
-| JobSpy: materials program manager | aggregator | 🟢 ok | 30 | 0 |  |
-| AMD (jibe) | api | 🔴 error | 0 | 0 | failing 11 runs in a row - check config. query 'supply chain': |
+| JobSpy: Tesla supply chain | aggregator | 🟢 ok | 4 | 0 |  |
+| JobSpy: hardware technical program manager datacenter | aggregator | 🟢 ok | 13 | 0 |  |
+| JobSpy: materials program manager | aggregator | 🟢 ok | 60 | 5 |  |
+| AMD (jibe) | api | 🔴 error | 0 | 0 | failing 12 runs in a row - check config. query 'supply chain': |
 | Amazon (amazon) | api | 🟢 ok | 72 | 0 |  |
-| Anduril (greenhouse) | api | 🟢 ok | 2646 | 0 |  |
+| Anduril (greenhouse) | api | 🟢 ok | 2642 | 2 |  |
 | Apple (apple) | api | 🟢 ok | 69 | 0 |  |
-| Applied Materials (workday) | api | 🟡 partial | 40 | 0 | query 'Supply Chain Program Manager': Client error '429 Too Many Requests' for url 'https: |
-| Astranis (greenhouse) | api | 🟢 ok | 143 | 0 |  |
+| Applied Materials (workday) | api | 🔴 error | 0 | 0 | query 'Supply Chain Program Manager': Client error '429 Too Many Requests' for url 'https: |
+| Astranis (greenhouse) | api | 🟢 ok | 144 | 0 |  |
 | Broadcom (workday) | api | 🔴 error | 0 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://broadcom.wd1.m |
 | Cisco (workday) | api | 🔴 error | 0 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://cisco.wd5.mywo |
-| Crusoe (ashby) | api | 🟢 ok | 243 | 0 |  |
+| Crusoe (ashby) | api | 🟢 ok | 241 | 0 |  |
 | Etched (ashby) | api | 🟢 ok | 129 | 0 |  |
-| Figure AI (greenhouse) | api | 🟢 ok | 26 | 0 |  |
-| Google (google) | api | 🟢 ok | 169 | 0 |  |
-| HPE (workday) | api | 🔴 error | 0 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://hpe.wd5.mywork |
-| Intel (workday) | api | 🟡 partial | 40 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://intel.wd1.mywo |
-| Lambda (ashby) | api | 🟢 ok | 116 | 0 |  |
+| Figure AI (greenhouse) | api | 🟢 ok | 24 | 0 |  |
+| Google (google) | api | 🟢 ok | 167 | 0 |  |
+| HPE (workday) | api | 🟡 partial | 94 | 0 | query 'Program Manager': Client error '429 Too Many Requests' for url 'https://hpe.wd5.myw |
+| Intel (workday) | api | 🔴 error | 0 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://intel.wd1.mywo |
+| Lambda (ashby) | api | 🟢 ok | 117 | 0 |  |
 | Lightmatter (greenhouse) | api | 🟢 ok | 78 | 0 |  |
-| Micron (workday) | api | 🟡 partial | 40 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://micron.wd1.myw |
-| Microsoft (eightfold) | api | 🟢 ok | 119 | 0 |  |
-| NXP (workday) | api | 🔴 error | 0 | 0 | failing 50 runs in a row - check config. query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://nxp.wd3.mywork |
-| Nvidia (workday) | api | 🔴 error | 0 | 0 | query 'Hardware Technical Program Manager': Client error '429 Too Many Requests' for url ' |
-| Qualcomm (eightfold) | api | 🟢 ok | 116 | 0 |  |
+| Micron (workday) | api | 🟡 partial | 20 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://micron.wd1.myw |
+| Microsoft (eightfold) | api | 🟢 ok | 117 | 0 |  |
+| NXP (workday) | api | 🔴 error | 0 | 0 | failing 51 runs in a row - check config. query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://nxp.wd3.mywork |
+| Nvidia (workday) | api | 🟡 partial | 40 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myw |
+| Qualcomm (eightfold) | api | 🟢 ok | 113 | 0 |  |
 | Samsung Semiconductor (workday) | api | 🔴 error | 0 | 0 | query 'Supply Chain': Client error '429 Too Many Requests' for url 'https://sec.wd3.mywork |
 | Saronic (ashby) | api | 🟢 ok | 347 | 0 |  |
-| Shield AI (lever) | api | 🟠 empty | 0 | 0 | failing 43 runs in a row - check config.  |
-| SpaceX (greenhouse) | api | 🟢 ok | 3635 | 0 |  |
-| Tenstorrent (greenhouse) | api | 🟢 ok | 140 | 0 |  |
+| Shield AI (lever) | api | 🟠 empty | 0 | 0 | failing 44 runs in a row - check config.  |
+| SpaceX (greenhouse) | api | 🟢 ok | 3629 | 0 |  |
+| Tenstorrent (greenhouse) | api | 🟢 ok | 138 | 0 |  |
 | Zoox (lever) | api | 🟢 ok | 284 | 0 |  |
 | Meta (browser) | browser | 🟢 ok | 29 | 0 |  |
